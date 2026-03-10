@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color: var(--color-1);
+    --color-1: #fb2527;
+    --color-2: #0f7ad7;
+    --color-3: #ed9721;
+    --nav-background: var(--nav-background-1);
+    --nav-background-1: linear-gradient(
+        to right,
+        rgba(234, 234, 234, .5),
+        rgba(219, 219, 219, .5),
+        rgba(242, 242, 242, .5),
+        rgba(173, 169, 150, .5)
+    );
+    --nav-background-2: linear-gradient(
+        to right,
+        #eaeaea,
+        #dbdbdb,
+        #f2f2f2,
+        #ada996
+    );
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    overflow: hidden;
+    line-height: 1.6;
+    /* to make fonts cleaner */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a.none {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+ul.none {
+    list-style: none !important;
+    padding: 0;
+    margin: 0;
+}
+
+img.color-1{
+    filter: brightness(0) saturate(100%) invert(20%) sepia(95%) saturate(7000%) hue-rotate(-1deg);
+    transition: filter .5s ease;
+}
+
+img.color-2{
+    filter: brightness(0) saturate(100%) invert(33%) sepia(85%) saturate(2000%) hue-rotate(180deg);
+    transition: filter .5s ease;
+}
+
+img.color-3{
+    filter: brightness(0) saturate(100%) invert(70%) sepia(95%) saturate(3500%) hue-rotate(15deg);
+    transition: filter .5s ease;
+}
+
+::selection{
+    background-color: var(--main-color);
+    color: white;
+}

@@ -1,0 +1,226 @@
+@media (max-width: 1300px) {
+    /* <!--------------------------------------Nav-------------------------------------------> */
+
+    nav #NavContainer #NavRow1 #NavCol2{
+        position: absolute;
+        top: 100px;
+        left: 50%;
+        transform: translate(-50%);
+        background: var(--nav-background-2);
+        border-radius: 10px;
+        overflow: hidden;
+        padding: 0;
+        height: 0;
+        transition: all 0.5s ease;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2.show{
+        padding: 20px 0;
+        height: 230px;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2 #NavCol21 .nav-links{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2 #NavCol21 .nav-links li{
+        margin: 0 0 15px;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2 #NavCol22{
+        justify-content: center !important;
+    }
+
+    nav #ShopPopup ._container{
+        width: 350px;
+    }
+
+    /* <!--------------------------------------Header-------------------------------------------> */
+
+    [id^="HeaderCol"]{
+        height: 50% !important;
+    }
+
+    header .buttons .button:nth-child(1){
+        bottom: 40px;
+        left: auto;
+        right: 100px;
+    }
+
+    header .buttons .button:nth-child(2){
+        bottom: 40px;
+    }
+
+    /* <!--------------------------------------offer-------------------------------------------> */
+
+    #Offer{
+        flex-direction: column;
+    }
+
+    #Offer [class*="img"]{
+        width: 100%;
+    }
+
+    /* <!--------------------------------------Latest-------------------------------------------> */
+
+    #Latest #LatestContent>.row>[class^="col"]>.row>[class^="col"]>.row>[class*="col"] .img{
+        margin-bottom: none;
+        width: auto;
+        height: auto;
+        margin-right: 5px;
+        margin-left: 5px;
+    }
+
+    /* <!--------------------------------------Featured-------------------------------------------> */
+
+    #Featured #FeaturedContent>.row>[class^="col"] .popup>.row{
+        max-width: 350px;
+    }
+
+    /* <!--------------------------------------Footer-------------------------------------------> */
+    
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    /* <!--------------------------------------Nav-------------------------------------------> */
+
+    /* <!--------------------------------------Header-------------------------------------------> */
+
+    /* <!--------------------------------------offer-------------------------------------------> */
+
+    /* <!--------------------------------------Latest-------------------------------------------> */
+
+    /* <!--------------------------------------Featured-------------------------------------------> */
+
+    /* <!--------------------------------------Footer-------------------------------------------> */
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    /* <!--------------------------------------Nav-------------------------------------------> */
+
+    /* <!--------------------------------------Header-------------------------------------------> */
+
+    /* <!--------------------------------------offer-------------------------------------------> */
+
+    #Offer{
+        flex-direction: row;
+    }
+
+    #Offer [class*="img"]{
+        width: 50%;
+    }
+
+    /* <!--------------------------------------Latest-------------------------------------------> */
+
+        #Latest #LatestContent>.row>[class^="col"]>.row>[class^="col"]>.row>[class*="col"] .img{
+        margin-bottom: 20px;
+        width: 70px;
+        height: 70px;
+        margin-right: none;
+    }
+
+    /* <!--------------------------------------Featured-------------------------------------------> */
+
+    /* <!--------------------------------------Footer-------------------------------------------> */
+
+}
+
+@media (min-width: 768px) and (max-width: 1300px) {
+    /* <!--------------------------------------Nav-------------------------------------------> */
+
+    nav #ShopPopup ._container{
+        width: 750px;
+    }
+
+    /* <!--------------------------------------Header-------------------------------------------> */
+
+    [id^="HeaderCol"]{
+        height: 100% !important;
+    }
+
+    /* <!--------------------------------------offer-------------------------------------------> */
+
+    /* <!--------------------------------------Latest-------------------------------------------> */
+
+    #Featured #FeaturedContent>.row>[class^="col"] .popup>.row{
+        max-width: 750px;
+    }
+
+    /* <!--------------------------------------Featured-------------------------------------------> */
+
+    /* <!--------------------------------------Footer-------------------------------------------> */
+
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    /* <!--------------------------------------Nav-------------------------------------------> */
+
+    nav #NavContainer #NavRow1 #NavCol2{
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: translate(0);
+        background: transparent;
+        border-radius: 0;
+        overflow: visible;
+        padding: auto;
+        height: auto;
+        transition: all 1s ease;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2.show{
+        padding: auto;
+        height: auto;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2{
+        flex-direction: row;
+        align-items: center;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2 #NavCol21 .nav-links{
+        flex-direction: row;
+        align-items: center;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2 #NavCol21 .nav-links li{
+        margin: 0;
+    }
+
+    nav #NavContainer #NavRow1 #NavCol2 #NavRow2 #NavCol22{
+        justify-content: flex-end !important;
+    }
+
+    /* <!--------------------------------------Header-------------------------------------------> */
+
+    /* <!--------------------------------------offer-------------------------------------------> */
+
+    /* <!--------------------------------------Latest-------------------------------------------> */
+
+    /* <!--------------------------------------Featured-------------------------------------------> */
+
+    /* <!--------------------------------------Footer-------------------------------------------> */
+
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+    /* <!--------------------------------------Nav-------------------------------------------> */
+
+    /* <!--------------------------------------Header-------------------------------------------> */
+
+    /* <!--------------------------------------offer-------------------------------------------> */
+
+    /* <!--------------------------------------Latest-------------------------------------------> */
+
+    /* <!--------------------------------------Featured-------------------------------------------> */
+
+    /* <!--------------------------------------Footer-------------------------------------------> */
+
+}

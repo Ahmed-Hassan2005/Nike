@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Nike</title>
+    <link rel="icon" href="./imgs/Nav/nav-1.png">
+    
+    <!--------------------------------------metas------------------------------------------->
+    
+    <meta charset="UTF-8"> <!--Allows Arabic, English, symbols and emojis-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Allows the website to be responsive on different devices, Tells browser to match screen width, Sets initial zoom level-->
+    <meta name="description" content="Learn web development with practical examples."> <!--Appears in Google search results, Helps SEO ranking-->
+    <meta name="author" content="Ahmed Hassan"> <!--Tells search engines who created the page-->
+    <!--Used when sharing on social media like facebook, linkedin, whatsapp, etc-->
+    <meta property="og:title" content="My Website">
+    <meta property="og:description" content="Best site ever">
+    <meta property="og:image" content="image.jpg">
+    
+    <!--------------------------------------CSS------------------------------------------->
+    
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/animation.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responses.css">
+</head>
+<body>
+    <!--------------------------------------Nav------------------------------------------->
+
+    <nav>
+        <div id="NavContainer" class="container">
+            <div id="NavRow1" class="row align-items-center justify-content-between">
+                <div id="NavCol1" class="col-3">
+                    <div class="imgLogo">
+                        <img src="./imgs/Nav/nav.png" class="img-fluid color-1" onclick="goTo(0)">
+                    </div>
+                </div>
+                <div id="NavCol2" class="col-9">
+                    <div id="NavRow2" class="row">
+                        <div id="NavCol21" class="col-8">
+                            <ul class="nav-links none d-flex align-items-center justify-content-center">
+                                <li class="me-3 p-2 activated" onclick="goTo(0)">
+                                    <a class="none">Home</a>
+                                </li>
+                                <li class="me-3 p-2" onclick="goTo(1)">
+                                    <a class="none">Latest</a>
+                                </li>
+                                <li class="p-2" onclick="goTo(2)">
+                                    <a class="none">Featured</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="NavCol22" class="col-4 d-flex justify-content-end">
+                            <ul class="popup-buttons none d-flex align-items-center justify-content-center">
+                                <li class="me-3" onclick="">
+                                    <i class="fas fa-heart"></i>
+                                </li>
+                                <li class="me-3" onclick="toggleShopPopup(); defaultMessegeInShop()">
+                                    <i class="fas fa-shopping-cart" data-key-popup="shop"></i>
+                                </li>
+                                <li onclick="toggleLoginPopup()">
+                                    <i class="fas fa-user" data-key-popup="login"></i>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>    
+                <div id="NavCol3" class="col-1 d-flex d-lg-none justify-content-end">
+                    <i class="fas fa-bars" onclick="toggleNavMenu()"></i>
+                </div>
+            </div>
+        </div>
+        <div id="ShopPopup" class="popup">
+            <div class="_container">
+                <div class="title">
+                    Shop
+                    <i class="far fa-times-circle exit" onclick="toggleShopPopup()"></i>
+                </div>
+                <div class="messege">
+                    There are no products
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 col-md-4">
+                            <div class="img">
+                                <img src="./imgs/Latest/shoe-1/1-1.png" alt="">
+                            </div>
+                            <h4>title bla bla</h4>
+                            <div class="price">
+                                Price : <del>120<sup>$</sup></del> <span>96.00<sup>$</sup></span>
+                            </div>
+                            <div class="size">
+                                Size : <span>S</span>
+                            </div>
+                            <div class="color">
+                                Color : <div class="dot" style="background-color: red;"></div>
+                            </div>
+                            <div class="buttons">
+                                <button class="remove-from-cart">Remove from Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="buyNow">
+                    <div class="button">Buy Now</div>
+                </div>
+            </div>
+        </div>
+        <div id="LoginPopup" class="popup">
+            <div class="_container">
+                <div class="title">
+                    Login
+                    <i class="far fa-times-circle exit" onclick="toggleLoginPopup()"></i>
+                </div>
+                <form action="">
+                    <input type="text" name="Username" placeholder="Username" required>
+                    <input type="password" name="Password" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                </form>
+            </div>
+        </div>
+        <div id="LoadingScreen" class="w-100 h-100 bg-black position-fixed top-0 left-0 d-flex align-items-center justify-content-center">
+            <img src="./imgs/Nav/loading.gif" alt="">
+        </div>
+    </nav>
+
+    <!--------------------------------------Header------------------------------------------->
+
+    <header class="position-relative w-100 vh-100">
+        <div class="buttons position-absolute w-100 h-100 top-0 left-0">
+            <div class="button position-absolute" onclick="prevContent()">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="button position-absolute" onclick="nextContent()">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+        </div>
+        <div class="content1 w-100 h-100">
+            <div id="HeaderContainer1" class="container h-100">
+                <div id="HeaderRow1" class="row h-100">
+                    <div id="HeaderCol11" class="col-md-5 col-12 h-100 text">
+                        <h4>Nike Red Shoes</h4>
+                        <h1>Nike Metcon Shoes</h1>
+                        <p>
+                            Step up your game with red Nike shoes — lightweight, 
+                            comfortable, and designed for style and performance. 
+                            Perfect for running, training, or everyday wear.
+                        </p>
+                        <div class="button" onclick="goTo(1)">See More</div>
+                    </div>
+                    <div id="HeaderCol12" class="col-md-7 col-12 imgs">
+                        <div class="img1">
+                            <img src="./imgs/Header/red-run.png" class=" img-fluid">
+                        </div>
+                        <div class="img2">
+                            <img src="./imgs/Header/red-shoe.png" class=" img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="content2 w-100 h-100">
+            <div id="HeaderContainer2" class="container h-100">
+                <div id="HeaderRow2" class="row h-100">
+                    <div id="HeaderCol21" class="col-md-5 col-12 h-100 text">
+                        <h4>Nike Blue Shoes</h4>
+                        <h1>Nike Metcon Shoes</h1>
+                        <p>
+                            Step up your game with blue Nike shoes — lightweight, 
+                            comfortable, and designed for style and performance. 
+                            Perfect for running, training, or everyday wear.
+                        </p>
+                        <div class="button" onclick="goTo(1)">See More</div>
+                    </div>
+                    <div id="HeaderCol22" class="col-md-7 col-12 imgs">
+                        <div class="img1">
+                            <img src="./imgs/Header/blue-run.png" class=" img-fluid">
+                        </div>
+                        <div class="img2">
+                            <img src="./imgs/Header/blue-shoe.png" class=" img-fluid">
+                        </div>                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="content3 w-100 h-100">
+            <div id="HeaderContainer3" class="container h-100">
+                <div id="HeaderRow3" class="row h-100">
+                    <div id="HeaderCol31" class="col-md-5 col-12 h-100 text">
+                        <h4>Nike Yellow Shoes</h4>
+                        <h1>Nike Metcon Shoes</h1>
+                        <p>
+                            Step up your game with yellow Nike shoes — lightweight, 
+                            comfortable, and designed for style and performance. 
+                            Perfect for running, training, or everyday wear.
+                        </p>
+                        <div class="button" onclick="goTo(1)">See More</div>
+                    </div>
+                    <div id="HeaderCol32" class="col-md-7 col-12 imgs">
+                        <div class="img1">
+                            <img src="./imgs/Header/yellow-run.png" class=" img-fluid">
+                        </div>
+                        <div class="img2">
+                            <img src="./imgs/Header/yellow-shoe.png" class=" img-fluid">
+                        </div>                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--------------------------------------offer------------------------------------------->
+
+    <section id="Offer">
+        <div class="img1">
+            <img src="./imgs/Offer/offer-1.png" alt="" onclick="goTo(0)">
+        </div>
+        <div class="img2">
+            <img src="./imgs/Offer/offer-2.png" alt="" onclick="goTo(0)">
+        </div>
+    </section>
+    
+    <!--------------------------------------Latest------------------------------------------->
+
+    <section id="Latest" class="">
+        <div class="title">
+            <h2>LATEST PRODUCTS</h2>
+            <img src="./imgs/Latest/title.png" alt="" class="img-fluid">
+        </div>
+        <div id="LatestContent" class="container">
+            <!-- <div class="row">
+                <div class="col-12 col-lg-6">
+                    <div class="row">
+                        <div class="col-12 col-sm-2 flex-row flex-sm-column">
+                            <div class="row p-0">
+                                <div class="col-3 col-sm-12 p-0">
+                                    <div class="img">
+                                        <img src="./imgs/Latest/shoe-17/17-1.png" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-3 col-sm-12 p-0">
+                                    <div class="img">
+                                        <img src="./imgs/Latest/shoe-17/17-2.png" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-3 col-sm-12 p-0">
+                                    <div class="img">
+                                        <img src="./imgs/Latest/shoe-17/17-3.png" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                                <div class="col-3 col-sm-12 p-0">
+                                    <div class="img">
+                                        <img src="./imgs/Latest/shoe-17/17-4.png" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" col-12 col-sm-10">
+                            <div class="img">
+                                <img src="./imgs/Latest/shoe-17/17-1.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" col-12 col-lg-6">
+                    <h3>New Nike White Airmax Shoes</h3>
+                    <p>
+                        Nike shoes are designed for performance, comfort, and style. 
+                        They feature innovative cushioning, lightweight materials, 
+                        and durable construction to support athletes and everyday users. 
+                        With modern designs and advanced technology, Nike footwear enhances movement, 
+                        reduces impact, and provides reliable traction, making them suitable for sports, 
+                        training, running, and casual wear.
+                    </p>
+                    <div class="price">
+                        Price : <del>120<sup>$</sup></del> <span>96<sup>$</sup></span>
+                    </div>
+                    <div class="size">
+                        Size : 
+                        <div>S</div>
+                        <div>M</div>
+                        <div>L</div>
+                        <div>XL</div>
+                    </div>
+                    <div class="button add-to-cart" onclick="">Add To Cart</div>
+                    <div class="button remove-from-cart hide" onclick="">Remove From Cart</div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+    
+    <!--------------------------------------Featured------------------------------------------->
+
+    <section id="Featured" class="">
+        <div class="title">
+            <h2>FEATURED PRODUCTS</h2>
+            <img src="./imgs/Latest/title.png" alt="" class="img-fluid">
+        </div>
+        <div id="FeaturedContent" class="container">
+            <div class="row">
+                <!-- <div class="col-12 col-sm-6 col md-4 col-lg-3">
+                    <div class="discount  position-absolute">-16%</div>
+                    <div class="img">
+                        <img src="./imgs/Latest/shoe-1/1-1.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="magnifyingGlass position-absolute" onclick="">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <div class="dots">
+                        <span onclick=""></span>
+                        <span onclick=""></span>
+                        <span onclick=""></span>
+                        <span onclick=""></span>
+                    </div>
+                    <h5>Basketball Shoes</h5>
+                    <div class="price">
+                        <del>120<sup>$</sup></del> <span>96<sup>$</sup></span>
+                    </div>
+                    <div class="popup">
+                        <div class="row">
+                            <div class="col-12 col-md-6">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <img src="./imgs/Latest/shoe-1/1-1.png" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-3">
+                                        <img src="./imgs/Latest/shoe-1/1-1.png" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-3">
+                                        <img src="./imgs/Latest/shoe-1/1-2.png" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-3">
+                                        <img src="./imgs/Latest/shoe-1/1-3.png" alt="" class="img-fluid">
+                                    </div>
+                                    <div class="col-3">
+                                        <img src="./imgs/Latest/shoe-1/1-4.png" alt="" class="img-fluid">
+                                    </div>
+                                </div>
+                            </div>                            
+                            <div class=" col-12 col-md-6">
+                                <h3>Featured Product</h3>
+                                <div class="_price">
+                                    Price : <del>120<sup>$</sup></del> <span>96<sup>$</sup></span>
+                                </div>
+                                <hr>
+                                <p>Description of the featured product goes here. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veritatis omnis doloremque incidunt ut, ipsam reprehenderit in optio magnam suscipit assumenda beatae tempora aliquid nulla molestiae dolorem blanditiis facilis voluptatum accusantium?</p>
+                                <div class="size">
+                                    Size:
+                                    <span onclick="">S</span>
+                                    <span onclick="">M</span>
+                                    <span onclick="">L</span>
+                                    <span onclick="">XL</span>
+                                </div>
+                                <div class="color">
+                                    Color:
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <div class="button">Add to Cart</div>
+                                <div class="button hide">Remove Cart</div>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!--------------------------------------Footer------------------------------------------->
+
+    <footer>
+        © 2021 <span>SemiCode</span>, Ltd. | All Rights Reserved .
+    </footer>
+    
+    <!--------------------------------------javaScript------------------------------------------->
+
+    <script src="./js/bootstrap.js"></script>
+    <script src="./js/shoes.js"></script>
+    <script src="./js/MyMath.js"></script>
+    <script src="./js/functions.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
